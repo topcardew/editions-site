@@ -1,0 +1,268 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: #fbfaf8;
+  color: #000;
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+button, input, textarea { font: inherit; }
+button {
+  appearance: none;
+  background: none;
+  border: 0;
+  color: inherit;
+  cursor: pointer;
+  padding: 0;
+  text-align: left;
+}
+img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.hidden { display: none !important; }
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: rgba(251, 250, 248, 0.95);
+  backdrop-filter: blur(8px);
+}
+.header-inner {
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.site-title { max-width: 180px; letter-spacing: -0.01em; }
+.desktop-nav { display: none; }
+.mobile-menu-toggle { display: flex; gap: 8px; align-items: center; }
+.mobile-nav {
+  padding: 0 16px 16px;
+  border-top: 1px solid rgba(0,0,0,0.08);
+  display: grid;
+  gap: 12px;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.desktop-nav button:hover,
+.mobile-nav button:hover,
+.site-title:hover,
+.landing-links button:hover,
+.landing-editions button:hover,
+.home-list button:hover,
+.artists-list button:hover { opacity: 0.6; }
+.desktop-nav button.active,
+.mobile-nav button.active {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.main-content { padding: 24px 16px 64px; }
+.page { display: none; }
+.page.active { display: block; }
+.page-shell {
+  max-width: 1120px;
+  font-size: 14px;
+  line-height: 1.7;
+  letter-spacing: -0.01em;
+}
+.page-shell h1 {
+  margin: 0 0 32px;
+  font-size: 14px;
+  font-weight: normal;
+  line-height: 1.6;
+}
+.landing-grid { display: grid; gap: 32px; }
+.landing-main { display: grid; gap: 20px; }
+.landing-image-wrap,
+.feature-image-wrap {
+  width: 100%;
+  overflow: hidden;
+  background: #efefef;
+  border-radius: 20px;
+  aspect-ratio: 4 / 5;
+}
+.landing-copy { max-width: 720px; }
+.landing-headline {
+  margin: 0;
+  font-size: 24px;
+  line-height: 1.05;
+  letter-spacing: -0.05em;
+}
+.landing-subcopy {
+  margin: 12px 0 0;
+  max-width: 420px;
+  color: rgba(0,0,0,0.65);
+  font-size: 14px;
+  line-height: 1.7;
+}
+.landing-side {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.landing-links,
+.landing-editions,
+.home-list,
+.artists-list { display: grid; gap: 8px; }
+.landing-editions { max-width: 260px; color: rgba(0,0,0,0.65); }
+.home-grid,
+.artists-grid,
+.edition-item,
+.info-row,
+.contact-row { display: grid; gap: 24px; }
+.home-intro {
+  margin: 0 0 32px;
+  max-width: 640px;
+  font-size: 17px;
+  line-height: 1.8;
+  letter-spacing: -0.02em;
+}
+.info-row,
+.contact-row,
+.publication-row,
+.edition-item {
+  border-top: 1px solid rgba(0,0,0,0.08);
+  padding-top: 16px;
+}
+.info-row:first-of-type,
+.contact-row:first-of-type,
+.publication-row:first-of-type,
+.edition-item:first-of-type {
+  border-top: 0;
+  padding-top: 0;
+}
+.info-label { color: rgba(0,0,0,0.5); }
+.info-copy p { margin: 0 0 18px; }
+.info-copy p:last-child { margin-bottom: 0; }
+.artist-detail h2 {
+  margin: 0 0 16px;
+  font-size: 18px;
+  line-height: 1.5;
+  letter-spacing: -0.02em;
+  font-weight: normal;
+}
+.artist-detail p { margin: 0 0 32px; }
+.artist-button.active {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.edition-meta {
+  color: rgba(0,0,0,0.7);
+  display: grid;
+  gap: 4px;
+}
+.edition-title { color: #000; }
+.edition-content p { margin: 0; max-width: 700px; }
+.portrait-mobile { margin-top: 24px; }
+.edition-foot {
+  margin-top: 20px;
+  color: rgba(0,0,0,0.7);
+  line-height: 1.6;
+}
+.publication-row { display: grid; gap: 4px; }
+.publication-row div:nth-child(2),
+.publication-row div:nth-child(3) { color: rgba(0,0,0,0.7); }
+
+@media (min-width: 640px) {
+  .site-header { padding: 16px 24px 0; }
+  .header-inner { padding: 0; }
+  .mobile-nav { padding-left: 0; padding-right: 0; }
+  .main-content { padding: 32px 24px 80px; }
+  .page-shell { font-size: 15px; }
+  .page-shell h1 { margin-bottom: 40px; font-size: 16px; }
+  .landing-grid { gap: 40px; }
+  .landing-main { gap: 24px; }
+  .landing-image-wrap,
+  .feature-image-wrap { aspect-ratio: 3 / 4; }
+  .landing-headline { font-size: 34px; }
+  .landing-subcopy { font-size: 15px; }
+  .home-intro { font-size: 18px; }
+  .home-grid,
+  .artists-grid,
+  .edition-item,
+  .info-row,
+  .contact-row { gap: 32px; }
+}
+
+@media (min-width: 768px) {
+  .site-header { padding: 0; }
+  .header-inner { padding: 16px 32px; }
+  .main-content { padding: 40px 32px 80px; }
+  .desktop-nav {
+    display: flex;
+    gap: 24px;
+    font-size: 13px;
+    line-height: 1.5;
+  }
+  .mobile-menu-toggle,
+  .mobile-nav { display: none !important; }
+  .page-shell {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+  .page-shell h1 {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+  .landing-side,
+  .home-list,
+  .artists-list {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+  .landing-links,
+  .landing-editions,
+  .home-list,
+  .artists-list { gap: 4px; }
+  .landing-headline { font-size: 42px; }
+  .landing-subcopy { line-height: 1.6; }
+  .home-intro {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+}
+
+@media (min-width: 1024px) {
+  .landing-grid {
+    grid-template-columns: minmax(0, 1fr) 280px;
+    gap: 48px;
+  }
+  .landing-main { gap: 24px; }
+  .landing-image-wrap {
+    border-radius: 28px;
+    aspect-ratio: 15 / 16;
+  }
+  .landing-headline { font-size: 54px; }
+  .landing-side { justify-content: space-between; }
+  .home-grid {
+    grid-template-columns: 280px minmax(0, 1fr);
+    gap: 48px;
+  }
+  .artists-grid,
+  .edition-item,
+  .info-row,
+  .contact-row {
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 48px;
+  }
+  .feature-image-wrap {
+    border-radius: 0;
+    aspect-ratio: 16 / 10;
+  }
+  .portrait-mobile {
+    aspect-ratio: 16 / 10;
+    border-radius: 0;
+  }
+  .publication-row {
+    grid-template-columns: 1fr 180px 120px;
+    gap: 12px;
+  }
+}

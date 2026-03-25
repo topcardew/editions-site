@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>North Arcade Editions</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <div class="header-inner">
+        <button class="site-title" data-page="landing">North Arcade Editions</button>
+
+        <nav class="desktop-nav">
+          <button data-page="home">Home</button>
+          <button data-page="about">About</button>
+          <button data-page="artists">Artists</button>
+          <button data-page="editions">Editions</button>
+          <button data-page="publications">Publications</button>
+          <button data-page="contact">Contact</button>
+        </nav>
+
+        <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+          <span>Menu</span>
+        </button>
+      </div>
+
+      <nav class="mobile-nav hidden" id="mobileNav">
+        <button data-page="home">Home</button>
+        <button data-page="about">About</button>
+        <button data-page="artists">Artists</button>
+        <button data-page="editions">Editions</button>
+        <button data-page="publications">Publications</button>
+        <button data-page="contact">Contact</button>
+      </nav>
+    </header>
+
+    <main class="main-content">
+      <section class="page active" id="page-landing">
+        <div class="landing-grid">
+          <div class="landing-main">
+            <div class="landing-image-wrap">
+              <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1600&q=80" alt="Atmospheric landscape" />
+            </div>
+
+            <div class="landing-copy">
+              <p class="landing-headline">Editions that sit somewhere between image, residue and printed matter.</p>
+              <p class="landing-subcopy">A restrained platform for contemporary releases, with room for oddness, atmosphere and a slower kind of looking.</p>
+            </div>
+          </div>
+
+          <div class="landing-side">
+            <div class="landing-links">
+              <button data-page="artists">Artists</button>
+              <button data-page="editions">Editions</button>
+              <button data-page="publications">Publications</button>
+              <button data-page="about">About</button>
+              <button data-page="contact">Contact</button>
+            </div>
+
+            <div class="landing-editions">
+              <button data-page="editions">In the Field M. Davies March 2026</button>
+              <button data-page="editions">Ash Drift R. Morgan January 2026</button>
+              <button data-page="editions">Stone Weather E. Lewis November 2025</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="page" id="page-home">
+        <div class="page-shell">
+          <h1>Home</h1>
+          <div class="home-grid">
+            <div class="home-list">
+              <button data-page="editions">In the Field M. Davies March 2026</button>
+              <button data-page="editions">Ash Drift R. Morgan January 2026</button>
+              <button data-page="editions">Stone Weather E. Lewis November 2025</button>
+            </div>
+
+            <div class="home-main">
+              <p class="home-intro">North Arcade Editions is a contemporary editions platform focused on print, image and text-based releases. The site is designed to feel direct, calm and lightly editorial.</p>
+              <div class="feature-image-wrap">
+                <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1400&q=80" alt="Feature image" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="page" id="page-about">
+        <div class="page-shell">
+          <h1>About</h1>
+          <div class="info-row">
+            <div class="info-label">Profile</div>
+            <div class="info-copy">
+              <p>North Arcade Editions produces and presents small-run contemporary editions by artists working across print, photography, text and adjacent forms of publishing.</p>
+              <p>The emphasis is on careful production, modest scale and a direct presentation of the work. The visual language of the site takes cues from restrained gallery and studio websites rather than from retail design.</p>
+              <p>Editions are released in close collaboration with artists and printers, with a focus on clarity, pacing and long-term coherence rather than volume.</p>
+            </div>
+          </div>
+          <div class="info-row">
+            <div class="info-label">Approach</div>
+            <div class="info-copy">
+              <p>The platform can support editions, artist pages, occasional printed matter, release notes and small-scale publishing projects. It is meant to feel serious, legible and understated.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="page" id="page-artists">
+        <div class="page-shell">
+          <h1>Artists</h1>
+          <div class="artists-grid">
+            <div class="artists-list">
+              <button class="artist-button active" data-artist="M. Davies">M. Davies</button>
+              <button class="artist-button" data-artist="R. Morgan">R. Morgan</button>
+              <button class="artist-button" data-artist="E. Lewis">E. Lewis</button>
+              <button class="artist-button" data-artist="T. Hughes">T. Hughes</button>
+            </div>
+
+            <div class="artist-detail">
+              <h2 id="artistName">M. Davies</h2>
+              <p id="artistBio">M. Davies works across image, text and small-format print. Their work often deals with landscape, residue and the slowed-down reading of objects.</p>
+              <div class="feature-image-wrap">
+                <img id="artistImage" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80" alt="Artist feature" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="page" id="page-editions">
+        <div class="page-shell">
+          <h1>Editions</h1>
+
+          <article class="edition-item">
+            <div class="edition-meta">
+              <div class="edition-title">In the Field</div>
+              <div>M. Davies</div>
+              <div>March 2026</div>
+            </div>
+            <div class="edition-content">
+              <p>A small-format edition developed through close collaboration between artist and printer. The work is presented here with minimal framing so that the object, rather than the website, carries the emphasis.</p>
+              <div class="feature-image-wrap portrait-mobile">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1400&q=80" alt="In the Field" />
+              </div>
+              <div class="edition-foot">Pigment print, edition of 30<br />£180</div>
+            </div>
+          </article>
+
+          <article class="edition-item">
+            <div class="edition-meta">
+              <div class="edition-title">Ash Drift</div>
+              <div>R. Morgan</div>
+              <div>January 2026</div>
+            </div>
+            <div class="edition-content">
+              <p>A reduced and matter-of-fact presentation format suited to an editions platform that wants to feel closer to a gallery or project space than an online shop.</p>
+              <div class="feature-image-wrap portrait-mobile">
+                <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1400&q=80" alt="Ash Drift" />
+              </div>
+              <div class="edition-foot">Screenprint, edition of 20<br />£240</div>
+            </div>
+          </article>
+
+          <article class="edition-item">
+            <div class="edition-meta">
+              <div class="edition-title">Stone Weather</div>
+              <div>E. Lewis</div>
+              <div>November 2025</div>
+            </div>
+            <div class="edition-content">
+              <p>An edition presented in a stripped-back format with plain typography and open spacing, allowing the work to sit in a more editorial and less commercial context.</p>
+              <div class="feature-image-wrap portrait-mobile">
+                <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1400&q=80" alt="Stone Weather" />
+              </div>
+              <div class="edition-foot">Etching, edition of 15<br />£320</div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="page" id="page-publications">
+        <div class="page-shell">
+          <h1>Publications</h1>
+          <div class="publication-row"><div>Editions List No. 1</div><div>PDF catalogue</div><div>2026</div></div>
+          <div class="publication-row"><div>Release Notes</div><div>Printed leaflet</div><div>2026</div></div>
+          <div class="publication-row"><div>Archive Sheet</div><div>Studio handout</div><div>2025</div></div>
+        </div>
+      </section>
+
+      <section class="page" id="page-contact">
+        <div class="page-shell">
+          <h1>Contact</h1>
+          <div class="contact-row"><div class="info-label">General</div><div>info@northarcadeeditions.com</div></div>
+          <div class="contact-row"><div class="info-label">Instagram</div><div>@northarcadeeditions</div></div>
+          <div class="contact-row"><div class="info-label">Address</div><div>Studio 3<br />24 Market Arcade<br />Cardiff CF10</div></div>
+          <div class="contact-row"><div class="info-label">Opening Hours</div><div>By appointment<br />Thursday-Saturday<br />12-5pm</div></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
